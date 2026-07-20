@@ -39,6 +39,8 @@ and zoom — all from your Q-SYS design.
    add the `.qsys.lua` file to your design's **Scripting** component.
 4. Wire the controls as shown in the screenshots.
 
+![Screenshot 2](assets/YLink_Http_Client_02.png)
+
 ## Configuration
 
 | Control             | Type   | Description                              |
