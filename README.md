@@ -100,4 +100,4 @@ comments for any new functionality.
 
 ---
 
-*Maintained by the Q-SYS community.*
+*Maintained by the takouzlo / [erabytse]( https://erabytse.github.io).*
