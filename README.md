@@ -100,4 +100,4 @@ comments for any new functionality.
 
 ---
 
-*Maintained by the takouzlo / [erabytse]( https://erabytse.github.io).*
+*Maintained by takouzlo / [erabytse]( https://erabytse.github.io).*
