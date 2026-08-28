@@ -5,7 +5,9 @@
 > **Protocol :** HTTPS REST API  
 > **Device :** Yealink AVHub (Central Control API)
 
-![Screenshot 1](assets/YLink_Http_Client_01.png)
+<div align="center">
+  <img width="auto" height="auto" alt="YLink_Http_Client_01" src="https://github.com/user-attachments/assets/a4a6eae0-b53b-45a4-8cc1-89e2749bc3ae" />
+</div>
 
 ## Overview
 
@@ -38,8 +40,9 @@ and zoom — all from your Q-SYS design.
 3. Import `_yearlink_hub_plugin_1.1.qsys` as a **User Control Plugin (UCI)** or
    add the `.qsys.lua` file to your design's **Scripting** component.
 4. Wire the controls as shown in the screenshots.
-
-![Screenshot 2](assets/YLink_Http_Client_02.png)
+<div align="center">
+  <img width="auto" height="auto" alt="YLink_Http_Client_02" src="https://github.com/user-attachments/assets/9c2b30c9-b1ad-4ca1-bc51-124c03500ddd" />
+</div>
 
 ## Configuration
 
